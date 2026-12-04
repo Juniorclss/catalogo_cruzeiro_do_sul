@@ -1,8 +1,8 @@
 {
   "ok": true,
   "trigger": "once",
-  "startedAt": "2026-12-03T12:33:28.008Z",
-  "finishedAt": "2026-12-03T12:33:28.587Z",
+  "startedAt": "2026-12-04T19:01:26.574Z",
+  "finishedAt": "2026-12-04T19:01:27.158Z",
   "actions": [
     {
       "id": "news-editorial-body",
