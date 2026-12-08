@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-07T23:47:53.501Z",
+  "updatedAt": "2026-12-08T21:55:40.694Z",
   "sourceFile": "news-data.js",
   "checkedLimit": 80,
   "offline": false,
   "total": 80,
   "summary": {
-    "ok": 72,
+    "ok": 73,
     "review": 0,
-    "warning": 8,
+    "warning": 7,
     "error": 0,
     "manualFocus": 27,
     "newSinceLastAudit": 0,
     "missingImage": 0,
-    "unreachableImage": 8
+    "unreachableImage": 7
   },
   "slugs": [
     "decretos-do-governo-do-acre-trazem-nomeacoes-na-saude-fazenda-e-agricultura",
@@ -97,16 +97,6 @@
     "governo-federal-libera-estudos-cientificos-na-serra-do-divisor-no-acre"
   ],
   "reviewQueue": [
-    {
-      "slug": "decretos-do-governo-do-acre-trazem-nomeacoes-na-saude-fazenda-e-agricultura",
-      "title": "Decretos do governo do Acre trazem nomeações na Saúde, Fazenda e Agricultura",
-      "level": "warning",
-      "reasons": [
-        "image-unreachable"
-      ],
-      "imageUrl": "https://ac24horas.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-02-27-at-15.58.33-1-1200x801.jpeg",
-      "effectiveFocus": ""
-    },
     {
       "slug": "governadora-mailza-prestigia-cerimonia-de-certificacao-de-299-alunos-formados-em-cursos-tecnicos-em-cruzeiro-do-sul",
       "title": "Governadora Mailza prestigia cerimônia de certificação de 299 alunos formados em cursos técnicos em Cruzeiro do Sul",
@@ -194,9 +184,9 @@
       "publishedAt": "2026-04-24T14:09:31Z",
       "isNewSinceLastAudit": false,
       "imageUrl": "https://ac24horas.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-02-27-at-15.58.33-1-1200x801.jpeg",
-      "imageStatus": "unreachable",
-      "imageHttpStatus": null,
-      "imageContentType": "",
+      "imageStatus": "ok",
+      "imageHttpStatus": 200,
+      "imageContentType": "image/jpeg",
       "dimensionsFromUrl": {
         "width": 1200,
         "height": 801,
@@ -210,10 +200,8 @@
         "hasGroupSignal": false,
         "hasLandscapeSignal": true
       },
-      "level": "warning",
-      "reasons": [
-        "image-unreachable"
-      ]
+      "level": "ok",
+      "reasons": []
     },
     {
       "slug": "governadora-mailza-prestigia-cerimonia-de-certificacao-de-299-alunos-formados-em-cursos-tecnicos-em-cruzeiro-do-sul",
