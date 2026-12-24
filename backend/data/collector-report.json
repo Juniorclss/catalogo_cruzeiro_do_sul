@@ -3276,11 +3276,24 @@
         "collected": 0,
         "total": 20
       }
+    },
+    {
+      "time": "2026-12-24T17:15:12.327Z",
+      "news": {
+        "previous": 16,
+        "collected": 193,
+        "total": 16
+      },
+      "business": {
+        "previous": 20,
+        "collected": 0,
+        "total": 20
+      }
     }
   ],
   "totals": {
     "news": 16,
     "businesses": 20
   },
-  "lastUpdate": "2026-12-23T17:14:08.745Z"
+  "lastUpdate": "2026-12-24T17:15:12.327Z"
 }
